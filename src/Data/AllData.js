@@ -7,7 +7,10 @@ function AllData({children}) {
     const [text, setText] = useState([]);
 
     useEffect(() => {
-        
+        axios.get("https://dummyjson.com/products")
+        .then((Element) => {
+            setText(Element.data.products);
+        })
     }, []);
 
     return (

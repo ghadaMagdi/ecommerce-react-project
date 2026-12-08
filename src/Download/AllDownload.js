@@ -1,10 +1,10 @@
 import React from 'react'
 import Navbar from '../Home/Navbar'
 import Contact from './Contact'
-
+import { CartProvider } from 'react-use-cart'
 function AllDownload() {
   return (
-    <div>
+    <CartProvider>
         <Navbar/>
         <br/>
         <br/>
@@ -12,7 +12,7 @@ function AllDownload() {
         <br/>
         <br/>
         <Contact/>
-    </div>
+    </CartProvider>
   )
 }
 
